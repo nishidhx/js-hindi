@@ -7,7 +7,7 @@ const dc=["superman","flashman","batman"]
 
 
 
-                    
+
 //const greetList = ["Hello", " ", "Venkat", "!"];
 //"".concat(...greetList); // "Hello Venkat!"
 
@@ -37,4 +37,8 @@ console.log(Array.from({name:"hitesh"})) //[]
 
 let score1 = 100
 let score2 = 200
+
 console.log(Array.of(score1,score2))//[ 100, 200 ]
+
+
+//Array.from(5) → [] (not iterable)	      //Array.of(5) → [5]
